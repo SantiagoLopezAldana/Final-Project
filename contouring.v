@@ -2,7 +2,7 @@ module contouring #(parameter WIDTH = 128)(
     input wire clk,
     input wire rst,
     input wire valid,
-    input wire pixel, //gris
+    input wire pixel, //blanco/negro
     output reg valid_o,
 	output reg pixel_o);
 	

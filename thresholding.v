@@ -15,8 +15,8 @@ module thresholding
         end else begin
             valid_o <= valid;
 			if (valid) begin
-				if (gray > th) pixel <= 1; //si mayor al umbral NEGRO
-				else pixel <= 0; //si es menor es BLANCO
+				if (gray > th) pixel <= 1; //si mayor al umbral BLANCO
+				else pixel <= 0; //si es menor es NEGRO
 			end
         end
     end
